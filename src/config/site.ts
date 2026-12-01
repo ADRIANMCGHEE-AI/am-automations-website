@@ -18,7 +18,7 @@ export const socialLinks = [
     label: "LinkedIn",
     href: "https://www.linkedin.com/company/adrian-mcghee-automations/",
   },
-  { label: "X", href: "https://x.com/AdrianMcgheeAI" },
+  { label: "X", href: "https://x.com/AdrianHJMcghee" },
 ] as const;
 export const whatsappUrl = `https://wa.me/${site.whatsappDigits}?text=${encodeURIComponent(site.whatsappMessage)}`;
 export const navigation = [
